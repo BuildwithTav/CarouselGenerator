@@ -1,0 +1,56 @@
+{
+  "name": "crew-shoes-off",
+  "made": "20 Dec 2026, from Tav's batch of 32 photos (psychology angle, his call)",
+  "series": "CREW RITUALS",
+  "handle": "@skyhighsoles",
+  "caption": "Shoes off, shift over. Researchers call it a role transition: small rituals, like changing clothes, help the brain swap the work version of you for the home one. Studies even suggest walking through a doorway helps the brain file away the last scene. First thing through the door: shoes off, or kettle on?\n\n#CrewRituals #Psychology #CabinCrewLife #FlightAttendant #AfterTheShift",
+  "slides": [
+    {
+      "photo": "c3-home-standing.jpg",
+      "crop": [
+        0.0,
+        0.28,
+        1.0
+      ],
+      "label": "NO. 03 — SHOES OFF",
+      "headline": "Shoes off, shift over.",
+      "sub": "Why one small ritual flips the switch."
+    },
+    {
+      "photo": "c3-home-shoe.jpg",
+      "crop": [
+        0.0,
+        0.3,
+        1.0
+      ],
+      "label": "THE SWITCH",
+      "text": "Researchers who study work and home call it a role transition. Small rituals help the brain swap one role for the next."
+    },
+    {
+      "photo": "c3-bed-edge.jpg",
+      "crop": [
+        0.0,
+        0.1,
+        1.0
+      ],
+      "label": "THE RITUAL",
+      "text": "Changing clothes is a classic: the uniform comes off, and the work version of you goes with it."
+    },
+    {
+      "photo": "c3-bed-gloss.jpg",
+      "crop": [
+        0.0,
+        0.05,
+        1.0
+      ],
+      "label": "THE DOORWAY",
+      "text": "Studies suggest even walking through a doorway helps the brain file away the last scene. Shoes off at the door seals it."
+    },
+    {
+      "end": true,
+      "headline": "Shoes off at the door.",
+      "sub": "The shift isn't over until they are.",
+      "cta": "FOLLOW @SKYHIGHSOLES"
+    }
+  ]
+}

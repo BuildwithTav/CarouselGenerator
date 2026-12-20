@@ -1,0 +1,56 @@
+{
+  "name": "toe-fresh-start",
+  "made": "20 Dec 2026, from Tav's batch of 32 photos (psychology angle, his call)",
+  "series": "TOE FACTS",
+  "handle": "@skyhighsoles",
+  "caption": "Pedicure first, roster second. Researchers call it the fresh start effect: we're more likely to start new goals after a landmark like a new week, a new month or a birthday. A new roster counts too. French or colour?\n\n#FreshStart #Psychology #FrenchPedicure #CrewStyle #CabinCrewLife",
+  "slides": [
+    {
+      "photo": "c4-salon-wide.jpg",
+      "crop": [
+        0.0,
+        0.03,
+        1.0
+      ],
+      "label": "NO. 01 — THE FRESH START",
+      "headline": "Pedicure first, roster second.",
+      "sub": "Why a new start feels so good."
+    },
+    {
+      "photo": "c4-separators.jpg",
+      "crop": [
+        0.0,
+        0.1,
+        1.0
+      ],
+      "label": "THE FRESH START EFFECT",
+      "text": "Researchers found people are more likely to start new goals after a landmark: a new week, a new month, a birthday."
+    },
+    {
+      "photo": "c4-painting.jpg",
+      "crop": [
+        0.0,
+        0.2,
+        1.0
+      ],
+      "label": "THE NEW CHAPTER",
+      "text": "Landmarks seem to draw a line under the old you, so starting again feels easier. A new roster counts."
+    },
+    {
+      "photo": "c4-finished.jpg",
+      "crop": [
+        0.0,
+        0.0,
+        0.8
+      ],
+      "label": "THE FINISH",
+      "text": "And toenails grow at about half the speed of fingernails, so this fresh start lasts a while. Small details, taken seriously."
+    },
+    {
+      "end": true,
+      "headline": "New roster, new start.",
+      "sub": "The finish under the uniform.",
+      "cta": "FOLLOW @SKYHIGHSOLES"
+    }
+  ]
+}

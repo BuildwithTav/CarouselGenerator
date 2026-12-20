@@ -1,0 +1,56 @@
+{
+  "name": "nylon-spotlight",
+  "made": "20 Dec 2026, from Tav's batch of 32 photos (psychology angle, his call)",
+  "series": "NYLON NOTES",
+  "handle": "@skyhighsoles",
+  "caption": "Everyone noticed the ladder in your tights. Except they didn't. In a well-known Cornell study, students in an embarrassing T-shirt guessed half the room noticed; only about a quarter did. Psychologists call it the spotlight effect. Spare pair in the bag, or risk it?\n\n#NylonNotes #Psychology #CrewStyle #CabinCrewLife #UniformDetails",
+  "slides": [
+    {
+      "photo": "c1-stairs-pov.jpg",
+      "crop": [
+        0.0,
+        0.15,
+        1.0
+      ],
+      "label": "NO. 01 — THE SPOTLIGHT EFFECT",
+      "headline": "Everyone noticed. Except they didn't.",
+      "sub": "The ladder in your tights, and the psychology behind it."
+    },
+    {
+      "photo": "c1-apron.jpg",
+      "crop": [
+        0.0,
+        0.22,
+        1.0
+      ],
+      "label": "THE STUDY",
+      "text": "Cornell researchers sent students into a room in an embarrassing T-shirt. They guessed about half the room noticed."
+    },
+    {
+      "photo": "c1-stairs-crossed.jpg",
+      "crop": [
+        0.0,
+        0.2,
+        1.0
+      ],
+      "label": "THE REALITY",
+      "text": "Only about a quarter did. Psychologists call it the spotlight effect: we overestimate how much others notice us."
+    },
+    {
+      "photo": "c1-packs.jpg",
+      "crop": [
+        0.18,
+        0.0,
+        0.54
+      ],
+      "label": "THE SPARE PAIR",
+      "text": "The snag feels huge to you and invisible to almost everyone else. Many crew still pack a spare pair, just in case."
+    },
+    {
+      "end": true,
+      "headline": "Nobody saw the ladder.",
+      "sub": "Pack the spare anyway.",
+      "cta": "FOLLOW @SKYHIGHSOLES"
+    }
+  ]
+}

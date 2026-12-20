@@ -1,0 +1,56 @@
+{
+  "name": "crew-peak-end",
+  "made": "20 Dec 2026, from Tav's batch of 32 photos (psychology angle, his call)",
+  "series": "CREW RITUALS",
+  "handle": "@skyhighsoles",
+  "caption": "The flight ends at the door, and that's the part people remember. Psychologists call it the peak-end rule: we judge an experience by its most intense moment and by how it ends. One warm goodbye can rescue a bumpy flight. Take-off or landing?\n\n#CrewRituals #Psychology #CabinCrewLife #FlightAttendant #CrewLife",
+  "slides": [
+    {
+      "photo": "c2-door-sky.jpg",
+      "crop": [
+        0.0,
+        0.1,
+        1.0
+      ],
+      "label": "NO. 02 — THE PEAK-END RULE",
+      "headline": "The flight ends at the door.",
+      "sub": "And it's the part people remember."
+    },
+    {
+      "photo": "c2-stairs-crossed.jpg",
+      "crop": [
+        0.0,
+        0.15,
+        1.0
+      ],
+      "label": "THE RULE",
+      "text": "Psychologists found we judge an experience mostly by two moments: its most intense one, and how it ends."
+    },
+    {
+      "photo": "c2-door-legs-up.jpg",
+      "crop": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "label": "THE PROOF",
+      "text": "In one study, most people chose to repeat a longer cold-water test, simply because it ended a little less cold."
+    },
+    {
+      "photo": "c2-platform-shoe.jpg",
+      "crop": [
+        0.15,
+        0.0,
+        0.8
+      ],
+      "label": "SO, AT THE DOOR",
+      "text": "That's why the goodbye at the door matters so much. And why the shoes come off the second the last passenger leaves."
+    },
+    {
+      "end": true,
+      "headline": "Always end on a high.",
+      "sub": "Flights, shifts, everything.",
+      "cta": "FOLLOW @SKYHIGHSOLES"
+    }
+  ]
+}

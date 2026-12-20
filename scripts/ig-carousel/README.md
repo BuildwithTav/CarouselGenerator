@@ -114,3 +114,18 @@ fixes circulation; compression tights = medical stockings; crew all wear stilett
 | Spec | Badge | Made | Notes |
 |---|---|---|---|
 | `two-pairs.json` | CREW RITUALS | 20 Dec 2026 | Test set from Tav's 4 photos; not one of Muse's 15 |
+| `nylon-spotlight.json` | NYLON NOTES | 20 Dec 2026 | Spotlight effect (Gilovich et al. 2000). Suggested post 1 |
+| `crew-shoes-off.json` | CREW RITUALS | 20 Dec 2026 | Role transitions (Ashforth et al. 2000), doorway effect (Radvansky). Post 2 |
+| `crew-peak-end.json` | CREW RITUALS | 20 Dec 2026 | Peak-end rule, cold-water study (Kahneman et al. 1993). Post 3 |
+| `toe-fresh-start.json` | TOE FACTS | 20 Dec 2026 | Fresh start effect (Dai, Milkman & Riis 2014). Post 4 (Medium: bare toes) |
+
+**Psychology angle (Tav, 20 Dec 2026):** "the best viral ones will be about psychology that really
+makes people relate to themselves." Lead with a relatable, well-established finding (name the
+study loosely: "Cornell researchers", "in one study"), tie it to the photos, keep the one hedged
+fact rule. Avoid shaky pop psychology (power posing, "dopamine dressing", body-language claims).
+
+Photos from that batch not used yet: jump seat and terminal shots (good for a jump-seat set), the
+black-tights bar photo (AFTER HOURS), near-duplicates of the stairs/door shots. Left out on
+purpose: a pedicure shot with the technician's masked face, a knees-apart stairs shot, a hand
+adjusting tights at the toe, and legs up on a door with the red strap across the window (crew may
+read it as an armed door). The Wolford packet has a model's face on it, so it's cropped out.
