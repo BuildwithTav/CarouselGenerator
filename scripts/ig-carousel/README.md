@@ -6,6 +6,9 @@ photos (and usually a topic), Claude sends back the slides as PNGs plus the capt
 
 ## Making one
 
+Make **one carousel per request**. Tav posts them over several days and asks for the next one
+when he's ready ("I didn't need them all right now", 20 Dec 2026, after getting four at once).
+
 1. His uploads land in `/root/.claude/uploads/<session>/`. Copy the photos into a folder in the
    scratchpad. **Never commit his photos.** JPEG or PNG only.
 2. Look at every photo first. Leave out any with a face, and never use one with the
