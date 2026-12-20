@@ -1,0 +1,18 @@
+{
+  "name": "crew-two-pairs",
+  "made": "20 Dec 2026, test set from Tav's 4 photos",
+  "series": "CREW RITUALS",
+  "handle": "@skyhighsoles",
+  "caption": "Heels for the terminal, flats for the aisle. Many airlines split the pair, and anyone who has worked a twelve hour day on their feet knows why. Heels or flats for the aisle?\n\n#CrewRituals #CabinCrewLife #CrewStyle #UniformDetails #FlightAttendant",
+  "slides": [
+    {"photo": "p4.jpg", "crop": [0.0, 0.18, 1.0], "label": "NO. 01 — TWO PAIRS",
+     "headline": "Heels for the terminal, flats for the aisle.", "sub": "One shift, two pairs of shoes."},
+    {"photo": "p2.jpg", "crop": [0.08, 0.0, 0.81], "label": "THE INSIDER DETAIL",
+     "text": "Many airlines split the pair: a higher court shoe for the terminal, a lower one for the cabin."},
+    {"photo": "p3.jpg", "crop": [0.12, 0.0, 0.81], "label": "WHY IT MATTERS",
+     "text": "Hours of standing and sitting still let fluid settle around the ankles. A lower heel is simply kinder."},
+    {"photo": "p1.jpg", "crop": [0.0, 0.25, 1.0], "label": "AFTER THE SHIFT",
+     "text": "Home at last: shoes off at the door, and the uniform tights swapped for a little shimmer."},
+    {"end": true, "headline": "Two pairs, one long shift.", "sub": "New crew rituals every week.", "cta": "FOLLOW @SKYHIGHSOLES"}
+  ]
+}

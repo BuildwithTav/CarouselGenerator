@@ -99,6 +99,11 @@ Tav's own internal tool at `studio.buildwithtav.co/dashboard`, passphrase-protec
 - The Brand "What the content should include" field (`brands.pillars`) is a free-text description the AI reads whole. It is not a pick-list.
 - Carousels open on a live full-size preview built in the browser (`buildBrandSlides`), and images are rendered only when Tav presses Render images.
 
+### Instagram carousels (made in chat, not in the dashboard)
+- Tav posts Sky High Soles' Instagram by hand, and since 20 Dec 2026 has the carousels made in a Claude chat: he sends photos (and a topic), Claude sends back 5 PNG slides and the caption. Don't build this into the dashboard unless he asks.
+- Everything is in `scripts/ig-carousel/`: `build.py` (layout, fonts, render; no Node or Pillow needed), one JSON spec per carousel, and `README.md` with his rules, Muse's guardrails, verified facts and the 15 concepts. Read the README before making one.
+- Never commit his photos. Never use a photo with the OnlyFans watermark on Instagram, and no OnlyFans/wishlist/findom wording there (that's for X).
+
 ### Working in this sandbox
 - No egress to fal.ai, Supabase REST, or the live site. Use the Supabase MCP for data. The Vercel MCP has no team access, so check deploys with `gh api repos/BuildwithTav/CarouselGenerator/commits/<sha>/statuses`.
 - For pipeline changes, test by importing the route with a mocked `fetch` (Anthropic / fal / Supabase), then `npm run build`, push to `main`, and confirm the deploy status.
