@@ -86,9 +86,9 @@ def photo(path, crop):
             f'<div style="position:absolute;left:0;right:0;bottom:0;height:200px;background:linear-gradient(to bottom,rgba(14,12,10,0),{BG});"></div></div>')
 
 
-def chrome(n, total, handle):
-    # The end card already says who to follow, so it skips the small handle.
-    small = "" if n == total else f'<div style="position:absolute;left:72px;bottom:56px;font-size:16px;font-weight:600;letter-spacing:1px;opacity:0.55;">{html.escape(handle)}</div>'
+def chrome(n, total, handle, show_handle=True):
+    # An end card whose instruction already names the account skips the small handle.
+    small = "" if not show_handle else f'<div style="position:absolute;left:72px;bottom:56px;font-size:16px;font-weight:600;letter-spacing:1px;opacity:0.55;">{html.escape(handle)}</div>'
     return (small +
             f'<div style="position:absolute;right:72px;bottom:56px;font-size:16px;font-weight:600;letter-spacing:3px;color:{GOLD};">{n:02d} / {total:02d}</div>'
             f'<div style="position:absolute;left:0;right:0;bottom:0;height:4px;background:rgba(201,168,76,0.18);"></div>'
@@ -124,7 +124,7 @@ def build(spec, photos, fonts):
                     f'<div style="position:absolute;left:96px;right:96px;top:470px;">{serif(s["headline"], 92, 1.05)}'
                     + (f'<div style="font-size:24px;margin-top:28px;opacity:0.8;">{html.escape(s["sub"])}</div>' if s.get("sub") else "")
                     + f'<div style="width:70px;height:2px;background:{GOLD};margin:64px 0 26px;"></div>'
-                    f'<div style="font-size:24px;font-weight:600;letter-spacing:6px;color:{GOLD};">{html.escape(s["cta"])}</div></div>')
+                    f'<div style="font-size:24px;font-weight:600;letter-spacing:6px;color:{GOLD};white-space:pre-line;{"line-height:1.6;" if chr(10) in s["cta"] else ""}">{html.escape(s["cta"])}</div></div>')
         elif n == 1:
             # Cover: series badge, label, big headline and one plain line.
             body = (photo(photos / s["photo"], s["crop"]) + badge(series) +
@@ -134,7 +134,10 @@ def build(spec, photos, fonts):
         else:
             body = (photo(photos / s["photo"], s["crop"]) +
                     f'<div style="position:absolute;left:72px;right:72px;top:1018px;">{label(s["label"])}{serif(s["text"], 40)}</div>')
-        pages.append(page(fonts, body + chrome(n, total, handle)))
+        # The handle shows on every slide unless the end card's instruction already says it
+        # (FOLLOW @SKYHIGHSOLES); a "send this to..." end card keeps it.
+        show = handle.lower() not in s.get("cta", "").lower()
+        pages.append(page(fonts, body + chrome(n, total, handle, show)))
     return pages
 
 

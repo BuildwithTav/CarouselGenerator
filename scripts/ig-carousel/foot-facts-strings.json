@@ -1,0 +1,56 @@
+{
+  "name": "foot-facts-strings",
+  "made": "21 Dec 2026, from 2 photos Tav sent for it (feet in tan tights on carpet). He asked for share/send-worthy foot facts.",
+  "series": "FOOT FACTS",
+  "handle": "@skyhighsoles",
+  "caption": "There isn't a single muscle inside your toes. Muscles in your foot and leg move them on long tendons, like puppet strings. Stand up, lift your big toe and watch your arch rise. Did yours lift, yes or no?\n\n#DidYouKnow #Anatomy #ScienceFacts #CabinCrewLife #FlightAttendant",
+  "slides": [
+    {
+      "photo": "f1-toes.jpg",
+      "crop": [
+        0.0,
+        0.05,
+        1.0
+      ],
+      "label": "NO. 01 — SOUNDS MADE UP",
+      "headline": "There isn't a single muscle in your toes.",
+      "sub": "So what's wiggling them? Swipe."
+    },
+    {
+      "photo": "f2-wide.jpg",
+      "crop": [
+        0.36,
+        0.1,
+        0.64
+      ],
+      "label": "THE STRINGS",
+      "text": "Muscles in your foot and leg move them, pulling on long tendons like puppet strings."
+    },
+    {
+      "photo": "f1-toes.jpg",
+      "crop": [
+        0.36,
+        0.08,
+        0.6
+      ],
+      "label": "TRY IT",
+      "text": "Stand up and lift your big toe. A band under your foot pulls tight and your arch rises."
+    },
+    {
+      "photo": "f2-wide.jpg",
+      "crop": [
+        0.08,
+        0.4,
+        0.62
+      ],
+      "label": "WHILE YOU'RE DOWN THERE",
+      "text": "The bumps on your ankles aren't ankle bones. They're the ends of your leg bones."
+    },
+    {
+      "end": true,
+      "headline": "Fifty-two bones.",
+      "sub": "Twenty-six in each foot, about a quarter of all your bones.",
+      "cta": "SEND THIS TO SOMEONE\nON THEIR FEET ALL DAY"
+    }
+  ]
+}

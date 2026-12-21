@@ -31,8 +31,11 @@ when he's ready ("I didn't need them all right now", 20 Dec 2026, after getting 
 - Slide 1 (cover): series badge top left, gold label, big italic headline, one plain line.
 - Slides 2-4: photo on top (1000px, fading into black), gold label and one italic sentence
   below. Text never sits over the feet.
-- Slide 5 (end card): one line, a gold rule and **one instruction: FOLLOW @SKYHIGHSOLES**.
-  Tav: "It needs one clear instruction not 3 or 4." No follow/share/save list.
+- Slide 5 (end card): one line, a gold rule and **one instruction**, usually FOLLOW @SKYHIGHSOLES.
+  Tav: "It needs one clear instruction not 3 or 4." No follow/share/save list. Since Tav said
+  "share worthy and send worthy is key" (21 Dec 2026), a facts post can end on one send line
+  instead ("SEND THIS TO SOMEONE\nON THEIR FEET ALL DAY"; `\n` breaks the line), and then the
+  small handle stays on the card.
 - `NN / 05` and a gold progress line on every slide; the small @skyhighsoles is left off
   the end card because it already says it.
 
@@ -77,6 +80,10 @@ when he's ready ("I didn't need them all right now", 20 Dec 2026, after getting 
   red heels marked royal favour; men largely stopped wearing them in the 18th century.
 - Stiletto: depends on a thin steel shaft in the heel (1950s). Credited to Roger Vivier at
   Dior (1954), also André Perugia and Salvatore Ferragamo. Say "credited to".
+- Foot: 26 bones each, so 52 of an adult's 206 (about a quarter). No muscles inside the toes:
+  muscles in the foot and lower leg move them on tendons (lift your toes and the cords show on
+  top of the foot). The ankle bumps are the ends of the leg bones (inner: tibia, outer: fibula);
+  the real ankle bone, the talus, sits between them.
 - Foot: 26 bones, 33 joints, three arches. At push-off the big toe bends, the plantar
   fascia tightens like a windlass and the arch rises into a lever.
 - Sole: the inner arch is the thinnest, softest, most sensitive part; the heel the least.
@@ -121,6 +128,7 @@ fixes circulation; compression tights = medical stockings; crew all wear stilett
 | `crew-shoes-off.json` | CREW RITUALS | 20 Dec 2026 | Role transitions (Ashforth et al. 2000), doorway effect (Radvansky). Post 2 |
 | `crew-peak-end.json` | CREW RITUALS | 20 Dec 2026 | Peak-end rule, cold-water study (Kahneman et al. 1993). Post 3 |
 | `toe-fresh-start.json` | TOE FACTS | 20 Dec 2026 | Fresh start effect (Dai, Milkman & Riis 2014). Post 4 (Medium: bare toes) |
+| `foot-facts-strings.json` | FOOT FACTS | 21 Dec 2026 | From 2 photos (tan tights, carpet), each slide a crop of the part it's about. No muscles in the toes, windlass try-it, ankle bumps, 52 bones; ends on a send line. Low |
 
 **Psychology angle (Tav, 20 Dec 2026):** "the best viral ones will be about psychology that really
 makes people relate to themselves." Lead with a relatable, well-established finding (name the
