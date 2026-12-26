@@ -4,6 +4,12 @@ Tav posts Sky High Soles' Instagram by hand. Since 20 Dec 2026 he has carousels 
 Claude chat rather than the dashboard ("quicker for me to make them here for now"): he sends
 photos (and usually a topic), Claude sends back the slides as PNGs plus the caption.
 
+## Handle
+
+Her Instagram is **@sky_high_soles1**. The old @skyhighsoles account was banned (Tav, 26 Dec 2026),
+and the first carousels went out with the old handle on them. Every spec and the script's default
+use the new one; check it before rendering. Instagram shows usernames in lower case.
+
 ## Making one
 
 Make **one carousel per request**. Tav posts them over several days and asks for the next one
@@ -31,12 +37,12 @@ when he's ready ("I didn't need them all right now", 20 Dec 2026, after getting 
 - Slide 1 (cover): series badge top left, gold label, big italic headline, one plain line.
 - Slides 2-4: photo on top (1000px, fading into black), gold label and one italic sentence
   below. Text never sits over the feet.
-- Slide 5 (end card): one line, a gold rule and **one instruction**, usually FOLLOW @SKYHIGHSOLES.
+- Slide 5 (end card): one line, a gold rule and **one instruction**, usually FOLLOW @SKY_HIGH_SOLES1.
   Tav: "It needs one clear instruction not 3 or 4." No follow/share/save list. Since Tav said
   "share worthy and send worthy is key" (21 Dec 2026), a facts post can end on one send line
   instead ("SEND THIS TO SOMEONE\nON THEIR FEET ALL DAY"; `\n` breaks the line), and then the
   small handle stays on the card.
-- `NN / 05` and a gold progress line on every slide; the small @skyhighsoles is left off
+- `NN / 05` and a gold progress line on every slide; the small @sky_high_soles1 is left off
   the end card because it already says it.
 
 ## Tav's rules (these win over Muse's file)

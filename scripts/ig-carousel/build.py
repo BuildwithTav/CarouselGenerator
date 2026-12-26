@@ -115,7 +115,7 @@ def page(fonts, body):
 
 
 def build(spec, photos, fonts):
-    series, handle, slides = spec["series"], spec.get("handle", "@skyhighsoles"), spec["slides"]
+    series, handle, slides = spec["series"], spec.get("handle", "@sky_high_soles1"), spec["slides"]
     total, pages = len(slides), []
     for n, s in enumerate(slides, 1):
         if s.get("end"):
@@ -135,7 +135,7 @@ def build(spec, photos, fonts):
             body = (photo(photos / s["photo"], s["crop"]) +
                     f'<div style="position:absolute;left:72px;right:72px;top:1018px;">{label(s["label"])}{serif(s["text"], 40)}</div>')
         # The handle shows on every slide unless the end card's instruction already says it
-        # (FOLLOW @SKYHIGHSOLES); a "send this to..." end card keeps it.
+        # (FOLLOW @SKY_HIGH_SOLES1); a "send this to..." end card keeps it.
         show = handle.lower() not in s.get("cta", "").lower()
         pages.append(page(fonts, body + chrome(n, total, handle, show)))
     return pages
