@@ -5,10 +5,11 @@ import { logGenerationError } from "@/lib/genLog";
 
 export const maxDuration = 30;
 export const dynamic = "force-dynamic";
+const MAX_TRIES = 3;
 
-// Fires 3x/day (see vercel.json). For every brand with "twitter" in its
+// Fires 6x/day (see vercel.json). For every brand with "twitter" in its
 // platforms, posts one ready item due today or earlier that hasn't gone out
-// on X yet — so three firings a day post up to three times a day per brand.
+// on X yet — so six firings a day post up to six times a day per brand.
 // Which one is mixed, not oldest-first (see pickNextPost in postOrder.js):
 // a different kind (text / image / carousel) from the last post when one is
 // waiting, picked at random.
@@ -91,19 +92,32 @@ async function postNextForEachBrand() {
     ]);
     if (readyErr) { results.push({ brand: brand.slug, posted: false, error: "Couldn't load the queue: " + readyErr.message }); continue; }
     // A ChatGPT photo post still waiting for its photo never goes out.
-    const item = pickNextPost((ready || []).filter((i) => !i.needs_photo), last ? postKind(last) : null);
+    let pool = (ready || []).filter((i) => !i.needs_photo);
+    const lastKind = last ? postKind(last) : null;
+    let item = pickNextPost(pool, lastKind);
 
     if (!item) { results.push({ brand: brand.slug, posted: false, reason: "nothing ready", waiting: (ready || []).length }); continue; }
 
-    try {
+    // X refuses a post it already has ("duplicate content"), which happens
+    // when an earlier run posted it but couldn't record that. It would fail
+    // forever and waste a slot each time, so it's marked posted and the next
+    // one goes out instead.
+    for (let tries = 0; item && tries < MAX_TRIES; tries++) try {
       await postItemToX(supabase, item, brand);
       results.push({ brand: brand.slug, posted: true, itemId: item.id });
+      break;
     } catch (e) {
       console.error(`Twitter post failed for ${brand.slug}:`, e.message);
       // Recorded so a run of failed posts shows up in the database, not
       // only in Vercel's logs (X's login lapsed for 2 days unnoticed).
       await logGenerationError(brand.id, "post-twitter", item.id, e.message);
       results.push({ brand: brand.slug, posted: false, error: e.message });
+      if (!/duplicate content/i.test(e.message)) break;
+      const now = new Date().toISOString();
+      const { error: markErr } = await supabase.from("content_items").update({ status: "posted", posted_twitter_at: now, updated_at: now }).eq("id", item.id);
+      if (markErr) break;
+      pool = pool.filter((i) => i.id !== item.id);
+      item = pickNextPost(pool, lastKind);
     }
   }
   return results;

@@ -12,7 +12,7 @@ import { RejectDialog, RefStar, TeachPanel } from "./TeachAi";
 // belongs in this feed purely by destination (itemPlatforms includes
 // "twitter"), regardless of whether its shape is a raw X post or a full
 // branded carousel that also happens to go out on X.
-const POST_WINDOWS_UTC = ["09:00", "13:00", "18:00"];
+const POST_WINDOWS_UTC = ["08:00", "11:00", "14:00", "17:00", "20:00", "23:00"];
 const BATCH_TIME_UTC = "07:00";
 
 function nextWindow() {

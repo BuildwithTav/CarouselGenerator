@@ -25,7 +25,7 @@ export async function GET(req) {
     return Response.json({ item: await attachSlideUrls(data) });
   }
 
-  let q = supabase.from("content_items").select("*, brands(name, visual_theme)").order("scheduled_for", { ascending: false }).order("created_at", { ascending: false }).limit(200);
+  let q = supabase.from("content_items").select("*, brands(name, visual_theme)").order("scheduled_for", { ascending: false }).order("created_at", { ascending: false }).limit(600);
   if (brandId) q = q.eq("brand_id", brandId);
   if (status) q = q.eq("status", status);
   const { data, error } = await q;

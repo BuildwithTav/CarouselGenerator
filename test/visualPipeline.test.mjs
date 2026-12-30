@@ -326,7 +326,7 @@ test("plain mode: a carousel is one set, and a re-planned slide keeps the set's 
 });
 
 // ── Findom text posts ────────────────────────────────────────────────────
-test("Sky High text posts use the findom brief; photo posts keep the cabin-crew one", async () => {
+test("Sky High text posts use the findom brief some of the time; photo posts keep the cabin-crew one", async () => {
   reset(); restore();
   const { generateXPost, X_SLOTS, TEXT_FOCUS } = await import("@/lib/xContent");
   const slot = X_SLOTS.find((s) => s.key === "personality");
@@ -341,9 +341,15 @@ test("Sky High text posts use the findom brief; photo posts keep the cabin-crew 
   assert.ok(Object.values(TEXT_FOCUS["sky-high-soles"].links).some((l) => user.includes(l)), "the exact link is given");
   assert.match(out.postFormat, /^findom_/);
   assert.ok(out.theme);
+  // Most text posts are ordinary crew life, not findom.
+  reset();
+  await generateXPost(BRAND, { slot, pillar, format: "text", rand: () => 0.99 });
+  assert.doesNotMatch(String(calls.find((c) => c.kind === "anthropic").req.system), /findom/);
+  let rolls = 0;
+  const firstZero = () => (rolls++ ? 0.99 : 0);
   // A high roll: no link, either "in her bio" or no call to action at all.
   reset();
-  const out2 = await generateXPost(BRAND, { slot, pillar, format: "text", rand: () => 0.99 });
+  const out2 = await generateXPost(BRAND, { slot, pillar, format: "text", rand: firstZero });
   const user2 = JSON.stringify(calls.find((c) => c.kind === "anthropic").req.messages);
   assert.ok(!Object.values(TEXT_FOCUS["sky-high-soles"].links).some((l) => user2.includes(l)), "no link in this one");
   assert.ok(user2.includes("in her bio") || user2.includes("No call to action in this one"));

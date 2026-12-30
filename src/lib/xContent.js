@@ -148,6 +148,10 @@ Lean into suggestive and seductive, genuinely — a real physical, sensory momen
 // draft before it goes out.
 export const TEXT_FOCUS = {
   "sky-high-soles": {
+    // How often a text post uses this brief at all. Tav (30 Dec 2026) wanted
+    // text posts friendlier: life, crew life and light fantasy, not selling
+    // every time. The rest use the cabin-crew brief (VOICE_RULES).
+    share: 0.1,
     links: { wishlist: "throne.com/skyhighsoles", onlyfans: "onlyfans.com/skyhighsoles" },
     // How text posts end, mixed so the account doesn't read like the same
     // advert every time (Tav): the actual link, "in my bio", or no call to
@@ -280,7 +284,7 @@ function recentPostsBlock(recentPosts) {
 // imageGen.js), so a line like "slipped into the bath out of my tights"
 // gets a photo that actually shows that, not a vaguely-matching stock shot.
 export async function generateXPost(brand, { slot, pillar, format, recentPosts = [], feedback = [], photoIdea = null, rand = Math.random }) {
-  if (format === "text" && TEXT_FOCUS[brand?.slug]) return generateFindomTextPost(brand, { slot, recentPosts, feedback, rand });
+  if (format === "text" && TEXT_FOCUS[brand?.slug] && rand() < TEXT_FOCUS[brand.slug].share) return generateFindomTextPost(brand, { slot, recentPosts, feedback, rand });
   const needsPhotos = format === "single" || format === "carousel";
   const postFormat = pickPostFormat(slot);
 
