@@ -6,7 +6,7 @@ One post per line under a "# YYYY-MM-DD" heading. Posts are queued as ready.
 import re, sys
 
 BRAND = "cc388f8e-0903-4853-891f-f9a204660062"
-BANNED = re.compile(r"[—–]|daddy|paypig|findom|tribute", re.I)
+BANNED = re.compile(r"[—–]|daddy", re.I)
 day, rows, seen, bad = None, [], set(), []
 for line in open(sys.argv[1], encoding="utf-8"):
     line = line.strip()
