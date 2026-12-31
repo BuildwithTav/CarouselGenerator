@@ -5,6 +5,7 @@ import { logGenerationError } from "@/lib/genLog";
 
 export const maxDuration = 30;
 export const dynamic = "force-dynamic";
+export const fetchCache = "force-no-store";
 const MAX_TRIES = 3;
 
 // Fires 6x/day (see vercel.json). For every brand with "twitter" in its

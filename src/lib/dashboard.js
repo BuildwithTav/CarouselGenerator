@@ -10,7 +10,13 @@ export function dashboardAuthorized(req) {
 
 let cached;
 export function supabaseAdmin() {
-  if (!cached) cached = createClient(process.env.SUPABASE_URL, process.env.SUPABASE_SERVICE_KEY);
+  // Next.js can cache fetches made with GET, even in dynamic routes. It did:
+  // the posting cron's queue check has the same URL all day, so later runs
+  // reused the morning's answer, missing new posts and re-sending old ones
+  // (Dec 2026). Every database read must be fresh.
+  if (!cached) cached = createClient(process.env.SUPABASE_URL, process.env.SUPABASE_SERVICE_KEY, {
+    global: { fetch: (url, init) => fetch(url, { ...init, cache: "no-store" }) },
+  });
   return cached;
 }
 
